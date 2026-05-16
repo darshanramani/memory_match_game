@@ -1,17 +1,19 @@
-# memory_match_game
+## Screenshots
 
-A new Flutter project.
+### 1. Game Start Screen
+![Game Start Screen](Screenshots/1.png)
 
-## Getting Started
+### 2. Card Flipped Screen
+![Card Flipped Screen](Screenshots/2.png)
 
-This project is a starting point for a Flutter application.
+### 3. Multiple Pairs Matched
+![Multiple Pairs Matched](Screenshots/3.png)
 
-A few resources to get you started if this is your first Flutter project:
+### 4. Congratulations Dialog
+![Congratulations Dialog](Screenshots/4.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 5. Android Emulator Running
+![Android Emulator Running](Screenshots/5.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 6. Project Structure / Final Output
+![Project Structure](Screenshots/6.png)
